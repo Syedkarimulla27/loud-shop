@@ -12,3 +12,5 @@ Open index.html (internet needed for product data). No build step.
 
 ## Test
 UPI ID `fail@upi` fails; any other valid ID succeeds.
+
+## "I used an AI assistant to generate a first version, then reviewed, tested and changed it." ##
